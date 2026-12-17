@@ -1,5 +1,4 @@
 domain: engineering.lunar.public
 codeowners:
   - idelvall
-compliance: []
 description: GitHub Action that installs the Lunar CLI and runs the CI tracer
